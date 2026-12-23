@@ -1,4 +1,4 @@
-# calcopranumber تطبيق حساب العمليات الحسابية البسيطة
+# calcopranumber تطبيق حساب العمليات الحسابية
 
-# سياسات الخصوصية
-# https://fadykonsowa.github.io/calcopranumber/privacy-policy.html
+ # سياسات الخصوصية
+https://fadykonsowa.github.io/calcopranumber/privacy-policy.html
