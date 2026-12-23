@@ -1,4 +1,4 @@
-# calcopranumber تطبيق حساب العمليات الحسابية
+# calcopranumber تطبيق موبايل حساب العمليات الحسابية
 
 <a href="https://fadykonsowa.github.io/calcopranumber/" target="_blank">
 فتح تطبيق حساب العمليات الحسابية
