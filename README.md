@@ -1,7 +1,7 @@
 # calcopranumber تطبيق موبايل حساب العمليات الحسابية
 
 <a href="https://fadykonsowa.github.io/calcopranumber/" target="_blank">
-فتح تطبيق حساب العمليات الحسابية
+فتح تطبيق موبايل حساب العمليات الحسابية
 </a>
 
 https://fadykonsowa.github.io/calcopranumber/
